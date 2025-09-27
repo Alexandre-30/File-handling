@@ -1,0 +1,6 @@
+file= open("Student.txt","a")
+file.write(" This is the class of 8A. Each student has their information written in it.")
+file.close()
+file=open("Student.txt","r")
+print(file.readlines())
+file.close()
